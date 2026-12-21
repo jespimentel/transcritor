@@ -1,0 +1,30 @@
+﻿TRANSCRITOR
+
+Transcreve reuniões do Teams (instalado, no Edge ou no Chrome) neste computador.
+Nenhum áudio ou texto é enviado pela internet.
+
+COMO USAR
+1. Extraia o .zip inteiro para uma pasta sua, por exemplo Documentos\Transcritor.
+   Não é preciso instalar nada nem ser administrador.
+2. Abra Transcritor.exe. O ícone aparece na bandeja, perto do relógio.
+3. Quando uma reunião começar, clique em "Transcrever" no aviso.
+   Também dá para iniciar pelo botão direito no ícone.
+4. Use fone de ouvido. Sem ele, o microfone capta também os outros participantes.
+
+ÍCONE
+Cinza: parado.  Vermelho: gravando.  Amarelo: pausado.  Azul: processando.
+
+ONDE FICAM OS ARQUIVOS
+Na pasta Transcricoes do seu usuário, uma subpasta por reunião:
+  transcricao.txt            texto feito ao vivo
+  transcricao-revisada.txt   texto da opção "Revisar com mais precisão"
+  eu.wav e outros.wav        áudio (cerca de 230 MB por hora, somados)
+Nada é apagado automaticamente.
+
+BOM SABER
+- O mudo do Teams não silencia o Transcritor. Use "Pausar".
+- Com o Teams instalado, outros sons do computador também entram na transcrição.
+  Com o Teams no navegador, entra só o som daquele navegador.
+- Nomes que saem errados podem ser incluídos em "Termos", nas Configurações.
+- Se o Windows avisar que o programa é desconhecido, é porque ele não tem
+  assinatura digital. Em computador da empresa, o setor de TI pode bloqueá-lo.
