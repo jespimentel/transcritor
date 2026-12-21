@@ -2,6 +2,8 @@
 
 Programa para Windows que transcreve reuniões do Teams em texto, quase ao vivo, sem enviar áudio para a internet e sem exigir administrador. Este documento reúne a especificação, as decisões e os problemas que encontramos.
 
+Para Mac, veja também o [RECONSTRUIR-MAC.md](RECONSTRUIR-MAC.md).
+
 ## Como usar este documento
 
 **Com um assistente de programação (Claude Code ou semelhante):** crie uma pasta vazia, coloque este arquivo nela, abra o assistente ali e envie:
