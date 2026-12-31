@@ -3,9 +3,11 @@ param([switch]$Zip)
 $ErrorActionPreference = 'Stop'
 $raiz = $PSScriptRoot; $app = "$raiz\app"
 if (Get-Process Transcritor -ErrorAction SilentlyContinue) { throw 'Feche o Transcritor antes de empacotar.' }
-$env:DOTNET_ROOT = "$env:LOCALAPPDATA\Microsoft\dotnet"
+# Usa o .NET instalado na pasta do usuario (sem administrador) ou, se nao houver, o do PATH.
+$dotnet = "$env:LOCALAPPDATA\Microsoft\dotnet\dotnet.exe"
+if (Test-Path $dotnet) { $env:DOTNET_ROOT = Split-Path $dotnet } else { $dotnet = 'dotnet' }
 if (Test-Path $app) { Remove-Item $app -Recurse -Force }
-& "$env:DOTNET_ROOT\dotnet.exe" publish "$raiz\src\Transcritor" -c Release -o $app -v q --nologo -p:SelfContained=true -p:DebugType=none -p:SatelliteResourceLanguages=pt-BR
+& $dotnet publish "$raiz\src\Transcritor" -c Release -o $app -v q --nologo -p:SelfContained=true -p:DebugType=none -p:SatelliteResourceLanguages=pt-BR
 if ($LASTEXITCODE) { throw 'Falha ao compilar.' }
 Get-ChildItem "$app\runtimes" -Directory | Where-Object Name -ne 'win-x64' | Remove-Item -Recurse -Force
 # O Whisper precisa do Visual C++; na pasta dele, dispensa a instalacao com administrador.
