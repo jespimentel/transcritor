@@ -9,7 +9,7 @@ Transcreve reuniões do Microsoft Teams em texto, quase ao vivo, **sem enviar á
 
 O microfone vira `[Eu]` e o som da reunião vira `[Outros]`. Os demais participantes não são distinguidos entre si.
 
-> **Aviso:** o programa não avisa os participantes de que a reunião está sendo gravada. Antes de usar, verifique as leis e as regras da sua organização sobre gravação, consentimento e guarda de arquivos. Em computador de trabalho, peça autorização à TI.
+> **Aviso:** o programa não avisa os participantes de que a reunião está sendo gravada. Antes de usar, verifique as leis e as regras da sua organização sobre gravação, consentimento e guarda de arquivos.
 
 ## Recursos
 
@@ -106,4 +106,4 @@ As configurações ficam em `%LOCALAPPDATA%\Transcritor\config.json`:
 
 ## Licença
 
-Ainda não definida. Os componentes de terceiros têm licenças próprias (whisper.cpp, Whisper.net e NAudio usam a licença MIT).
+[MIT](LICENSE). Os componentes de terceiros têm licenças próprias: whisper.cpp, Whisper.net e NAudio também usam a MIT. Consulte os termos de cada modelo de voz antes de redistribuí-los.

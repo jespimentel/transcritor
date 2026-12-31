@@ -12,7 +12,7 @@ Para Mac, veja também o [RECONSTRUIR-MAC.md](RECONSTRUIR-MAC.md).
 
 **Sem assistente:** leia primeiro "Armadilhas". São os pontos que custam mais tempo.
 
-**Antes de usar em reuniões:** o programa não avisa os participantes de que está gravando. Verifique as regras da sua organização sobre gravação, aviso e guarda dos arquivos. Em computador da empresa, peça autorização à TI.
+**Antes de usar em reuniões:** o programa não avisa os participantes de que está gravando. Verifique as regras da sua organização sobre gravação, aviso e guarda dos arquivos.
 
 ## O que o programa faz
 
@@ -178,4 +178,4 @@ Publicar com o .NET incluído (`SelfContained=true`), manter só `runtimes\win-x
 
 - Nomes próprios e termos estrangeiros saem errados com frequência, mesmo na revisão.
 - O áudio ocupa cerca de 230 MB por hora, não é criptografado e não é apagado automaticamente.
-- O programa não tem assinatura digital; o Windows ou a TI podem bloqueá-lo.
+- O programa não tem assinatura digital; o Windows pode exibir um aviso ao abri-lo.

@@ -27,4 +27,4 @@ BOM SABER
   Com o Teams no navegador, entra só o som daquele navegador.
 - Nomes que saem errados podem ser incluídos em "Termos", nas Configurações.
 - Se o Windows avisar que o programa é desconhecido, é porque ele não tem
-  assinatura digital. Em computador da empresa, o setor de TI pode bloqueá-lo.
+  assinatura digital.
